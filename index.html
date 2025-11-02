@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Platformer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="hud">
+            <div class="hud-item">
+                <span class="label">SCORE</span>
+                <span id="score">000000</span>
+            </div>
+            <div class="hud-item">
+                <span class="coin-icon">●</span>
+                <span id="coins">00</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">LIVES</span>
+                <span id="lives">♥♥♥</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div id="gameOver" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <button onclick="restartGame()">TRY AGAIN</button>
+        </div>
+        <div id="winScreen" class="screen hidden">
+            <h1>YOU WIN!</h1>
+            <p>Congratulations!</p>
+            <button onclick="restartGame()">PLAY AGAIN</button>
+        </div>
+    </div>
+    <script src="js/game.js"></script>
+</body>
+</html>
